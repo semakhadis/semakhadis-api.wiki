@@ -1,1 +1,0 @@
-[HTTP REQUEST](#http-request) | [REQUIRED ARGUMENTS](#required-arguments) | [RESPONSE PARAMETERS](#response-parameter-json)
