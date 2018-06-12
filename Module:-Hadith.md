@@ -130,7 +130,11 @@
 
 Back to top  [⬆](#hadith)
 
+---
+
 # Update a Hadith
+[HTTP REQUEST](#http-request-1) | [REQUIRED ARGUMENTS](#required-arguments-1) | [RESPONSE PARAMETERS](#response-parameter-json-1) 
+
 
 ## HTTP REQUEST
 `PUT api/v1/hadith/{hadith_id}`
